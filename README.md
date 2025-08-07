@@ -1,1 +1,6 @@
 # What-OPD-specialties-does-Care-Cure-Hospital-offer-
+
+Care & Cure Multispeciality Hospital in Ahmedabad offers a wide range of OPD (Out‑Patient Department) specialties. They include medicine (general/internal medicine), orthopedics & joint replacement, general & laparoscopic surgery, pediatrics & neonatology, gynecology & obstetrics, cardiology, neuro‑surgery, nephrology (including dialysis), gastro‑surgery, uro‑surgery, plastic surgery, spine surgery, oncology surgery, pediatric surgery, as well as pathology, physiotherapy, X‑ray, sonography, 2D ECHO, pharmacy, IVF, trauma care, emergency & critical care, and a cafeteria for patient convenience 
+Altogether, this extensive suite of OPD services highlights Care & Cure Hospital’s position as a comprehensive, multi‑specialty healthcare provider, capable of addressing a broad spectrum of outpatient needs—from diagnostics and consults to specialized referrals—all under one roof. The diversity of departments ensures that patients seeking outpatient treatment can receive coordinated, high‑quality care across nearly all major medical disciplines.
+
+For more information: https://careandcurehospital.co.in/best‑opd‑and‑ipd‑services‑in‑ahmedabad/
